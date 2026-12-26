@@ -18,4 +18,7 @@ export const INITIAL_CATALOG: SourceCatalogEntry[] = [
   { id: "src-smn", name: "Servicio Meteorológico Nacional", platform: "official", handle: "smn.conagua.gob.mx", category: "institucion", trustLevel: "alta", topics: ["clima", "pronostico"] },
   { id: "src-camara", name: "Cámara de Diputados", platform: "official", handle: "diputados.gob.mx", category: "oficial", trustLevel: "alta", topics: ["legislativo"] },
   { id: "src-senado", name: "Senado de la República", platform: "official", handle: "senado.gob.mx", category: "oficial", trustLevel: "alta", topics: ["legislativo"] },
+  { id: "src-imparcial-oaxaca", name: "El Imparcial de Oaxaca", platform: "web", handle: "imparcialoaxaca.mx/feed", category: "medio", trustLevel: "media", topics: ["oaxaca", "regional"] },
+  { id: "src-quadratin-oaxaca", name: "Quadratín Oaxaca", platform: "web", handle: "oaxaca.quadratin.com.mx/feed", category: "medio", trustLevel: "media", topics: ["oaxaca", "regional"] },
+  { id: "src-google-oaxaca", name: "Google Noticias Oaxaca", platform: "web", handle: "news.google.com/rss/search?q=Oaxaca", category: "medio", trustLevel: "media", topics: ["oaxaca"] },
 ];
