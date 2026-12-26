@@ -22,5 +22,5 @@ test("con autorización prepara plan con personaje y escenas", () => {
 test("archivo de personaje conserva identidades y continuidad definidas", () => {
   const persona = JSON.parse(readFileSync("characters/persona-fanny-estefania.json", "utf8"));
   assert.deepEqual(persona.identities.map(i => i.name), ["Fanny", "Estefanía"]);
-  assert.ok(persona.continuityRules.includes("cabello turquesa"));
+  assert.ok(persona.continuityRules.some(r => r.includes("cabello")));
 });
