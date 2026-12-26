@@ -28,3 +28,16 @@ export class MotorFFmpeg {
     return { durationSec: Number(data.format.duration), format: data.format.format_name };
   }
 }
+
+export interface SlideshowInput { image: string; audio: string; output: string; }
+/** Video gratuito: ensambla imagen + audio con FFmpeg local, sin proveedores de pago. */
+export async function assembleSlideshow(ffmpegPath: string, input: SlideshowInput): Promise<string> {
+  for (const p of [input.image, input.audio, input.output]) {
+    if (/[;&|`$]/.test(p)) throw new Error("Ruta no permitida");
+  }
+  await run(ffmpegPath, ["-y", "-loop", "1", "-i", input.image, "-i", input.audio,
+    "-c:v", "libx264", "-tune", "stillimage", "-c:a", "aac", "-shortest",
+    "-pix_fmt", "yuv420p", input.output]);
+  log({ module: "motor-ffmpeg", action: "assemble-slideshow", result: input.output });
+  return input.output;
+}
