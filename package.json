@@ -4,12 +4,19 @@
   "private": true,
   "description": "Infraestructura modular para investigación, verificación y producción periodística audiovisual.",
   "type": "module",
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "typecheck": "tsc -p tsconfig.json --noEmit",
-    "test": "node --test tests/unit/core.test.mjs"
+    "test": "node --test tests/unit/core.test.mjs tests/unit/contracts.test.mjs"
   },
-  "dependencies": { "zod": "^3.23.0" },
-  "devDependencies": { "typescript": "^5.5.0", "@types/node": "^20.0.0" }
+  "dependencies": {
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "@types/node": "^20.0.0"
+  }
 }
