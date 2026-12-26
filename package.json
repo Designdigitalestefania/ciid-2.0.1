@@ -10,7 +10,7 @@
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "typecheck": "tsc -p tsconfig.json --noEmit",
-    "test": "node --test tests/unit/core.test.mjs tests/unit/contracts.test.mjs tests/unit/radar.test.mjs tests/unit/monitor.test.mjs tests/unit/fichas.test.mjs tests/unit/audiovisual.test.mjs tests/unit/productor.test.mjs tests/integration/flujo-completo.test.mjs tests/unit/persistence.test.mjs tests/unit/providers.test.mjs tests/unit/free-providers.test.mjs tests/unit/free-voice-video.test.mjs"
+    "test": "node --test tests/unit/core.test.mjs tests/unit/contracts.test.mjs tests/unit/radar.test.mjs tests/unit/monitor.test.mjs tests/unit/fichas.test.mjs tests/unit/audiovisual.test.mjs tests/unit/productor.test.mjs tests/integration/flujo-completo.test.mjs tests/unit/persistence.test.mjs tests/unit/providers.test.mjs tests/unit/free-providers.test.mjs tests/unit/free-voice-video.test.mjs tests/unit/pipeline.test.mjs"
   },
   "dependencies": {
     "msedge-tts": "^2.1.1",
