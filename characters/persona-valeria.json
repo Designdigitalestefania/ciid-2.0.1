@@ -1,0 +1,26 @@
+{
+  "id": "persona-valeria",
+  "nombre": "Valeria",
+  "producto": "Monitor Clima",
+  "edadAparente": "30-35",
+  "estaturaM": 1.65,
+  "cabello": "castaño oscuro, largo, ondulado",
+  "ojos": "café oscuro",
+  "personalidad": "segura, cálida, cercana, profesional",
+  "voz": "femenina, cálida, segura y natural",
+  "vestuario": "azul institucional, variaciones en tonos de azul",
+  "eslogan": "El tiempo, donde estés.",
+  "paleta": [
+    "#0A2D6B",
+    "#005BFF",
+    "#4DA8FF",
+    "#FFFFFF",
+    "#FF2D2D"
+  ],
+  "consistencia": [
+    "mismo rostro, cabello y estilo",
+    "maquillaje profesional natural y luminoso",
+    "fondo estudio Monitor Clima con mapas"
+  ],
+  "hojaMaestra": "en poder de la titular, no subida al repositorio público"
+}

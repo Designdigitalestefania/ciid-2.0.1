@@ -1,0 +1,16 @@
+{
+  "id": "persona-toxica-metalica",
+  "nombre": "La Tóxica Metálica",
+  "producto": "Monitor Noticias / Las Virulentas",
+  "cabello": "blanco platinado con mechones rosa neón",
+  "maquillaje": "rockero, delineado negro alado, labios rojos mate",
+  "actitud": "sarcástica, segura, tóxica",
+  "paleta": [
+    "blanco platinado",
+    "rosa neón",
+    "negro",
+    "plata",
+    "rojo labios"
+  ],
+  "hojaMaestra": "en poder de la titular, no subida al repositorio público"
+}
