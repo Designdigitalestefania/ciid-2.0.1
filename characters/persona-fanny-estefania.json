@@ -1,10 +1,33 @@
 {
   "id": "persona-fanny-estefania",
   "identities": [
-    { "name": "Fanny", "context": "Monitor Clima" },
+    {
+      "name": "Fanny",
+      "context": "Monitor Clima",
+      "role": "Conductora de entrada",
+      "personality": "Cálida, carismática, cercana, segura y espontánea",
+      "style": "Moderno, atrevido y elegante",
+      "accent": "Español mexicano",
+      "apparentAge": "25-30 años",
+      "height": "Baja (aprox. 1.52 m)",
+      "build": "Delgada, curvilínea",
+      "hair": "Lacio, negro con puntas turquesa/verde",
+      "eyes": "Café oscuro",
+      "skinTone": "Moreno claro",
+      "distinctiveTraits": ["Sonrisa amplia", "Arete llamativo en oreja derecha"],
+      "wardrobe": ["Vestido azul institucional", "Vestido negro", "Conjunto azul", "Vestido rojo", "Vestido blanco"],
+      "palette": ["#0A2B6B", "#1E90FF", "#FFFFFF", "#A7B0B8"],
+      "introScript": "¿Qué tal amigos? ¡Qué bueno que están con nosotros! Ahora vámonos con mi compañera Valeria, a Monitor Clima."
+    },
     { "name": "Estefanía", "context": "Monitor Noticias" }
   ],
-  "continuityRules": ["rostro", "cabello turquesa", "complexión", "arete"],
-  "authorizedReferences": [],
-  "restrictions": ["Uso de imágenes sujeto a autorización de su titular"]
+  "continuityRules": [
+    "Conservar siempre su rostro, facciones y expresión",
+    "Mantener el color y estilo de cabello característico",
+    "Vestuario ajustado, moderno y acorde a la identidad de Monitor Noticias",
+    "Actitud natural, sonriente y con seguridad ante cámara",
+    "Fondo de estudio con tonos azules y elementos gráficos de Monitor Noticias"
+  ],
+  "authorizedReferences": ["Hoja maestra de imagen Fanny — Monitor Noticias / Monitor Clima (archivo en poder de la titular)"],
+  "restrictions": ["Uso de imágenes sujeto a autorización de su titular", "La hoja maestra es referencia obligatoria de consistencia visual"]
 }
