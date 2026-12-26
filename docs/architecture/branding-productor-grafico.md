@@ -15,3 +15,14 @@ hojas maestras de Valeria y La Tóxica Metálica, La Cruz Oscura y dossier
 corporativo 2026. Logotipo MN azul/plata. Paleta oficial de trabajo:
 #0A2D6B #005BFF #4DA8FF #FFFFFF #FF2D2D, dorado de contexto. Imágenes de
 identidad no se suben al repositorio público sin autorización expresa.
+
+## Jerarquía tipográfica de titulares (referencia visual 2026-12-26)
+- Titular condensado extra bold, mayúsculas, inclinación ligera, blanco con
+  frase clave en azul eléctrico #005BFF y subrayado rojo.
+- Etiqueta roja superior izquierda (HECHO LAMENTABLE / ÚLTIMA HORA) y
+  ubicación con pin superior derecha.
+- Nombre propio grande en blanco con línea azul; bajada en dos líneas.
+- Caja de contexto translúcida con icono de alerta y palabra clave azul.
+- Pie negro con logotipo MN y lema, o firma de autor y etiquetas.
+- Variante política: VS central, retratos laterales con nombre y cargo,
+  fondo del lugar, firma y sección (Chile en el Ojo).
