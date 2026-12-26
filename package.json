@@ -10,7 +10,7 @@
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "typecheck": "tsc -p tsconfig.json --noEmit",
-    "test": "node --test tests/unit/core.test.mjs tests/unit/contracts.test.mjs tests/unit/radar.test.mjs tests/unit/monitor.test.mjs tests/unit/fichas.test.mjs"
+    "test": "node --test tests/unit/core.test.mjs tests/unit/contracts.test.mjs tests/unit/radar.test.mjs tests/unit/monitor.test.mjs tests/unit/fichas.test.mjs tests/unit/audiovisual.test.mjs"
   },
   "dependencies": {
     "zod": "^3.23.0"
