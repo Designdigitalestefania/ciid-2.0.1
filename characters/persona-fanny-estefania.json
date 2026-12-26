@@ -1,0 +1,10 @@
+{
+  "id": "persona-fanny-estefania",
+  "identities": [
+    { "name": "Fanny", "context": "Monitor Clima" },
+    { "name": "Estefanía", "context": "Monitor Noticias" }
+  ],
+  "continuityRules": ["rostro", "cabello turquesa", "complexión", "arete"],
+  "authorizedReferences": [],
+  "restrictions": ["Uso de imágenes sujeto a autorización de su titular"]
+}
