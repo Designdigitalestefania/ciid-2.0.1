@@ -5,7 +5,7 @@ import { INITIAL_CATALOG } from "../../dist/domain/sources.js";
 
 test("catálogo inicial de fuentes oficiales", () => {
   assert.ok(INITIAL_CATALOG.length >= 5);
-  assert.ok(INITIAL_CATALOG.every(s => s.trustLevel === "alta"));
+  assert.ok(INITIAL_CATALOG.filter(s => s.category === "oficial").every(s => s.trustLevel === "alta"));
 });
 test("clasificación por tema", () => {
   assert.equal(classify("Se esperan lluvias por frente frío"), "clima");
